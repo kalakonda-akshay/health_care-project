@@ -42,9 +42,9 @@ class RoleSelectorScreen extends StatelessWidget {
           child: Padding(
             padding: const EdgeInsets.all(20),
             child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              const Text('सहायक Sahayak', textAlign: TextAlign.center, style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold)),
+              const Text('उपकार Upakar', textAlign: TextAlign.center, style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold)),
               const SizedBox(height: 12),
-              const Text('Who is using Sahayak?\nसहायक का उपयोग कौन कर रहा है?', textAlign: TextAlign.center, style: TextStyle(fontSize: 20)),
+              const Text('Who is using Upakar?\nउपकार का उपयोग कौन कर रहा है?', textAlign: TextAlign.center, style: TextStyle(fontSize: 20)),
               const SizedBox(height: 28),
               _big(context, Icons.person, 'Patient', 'मरीज़', () => onPick(Role.patient)),
               const SizedBox(height: 16),

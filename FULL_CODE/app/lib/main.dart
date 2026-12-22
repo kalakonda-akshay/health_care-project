@@ -13,9 +13,9 @@ class SahayakApp extends StatelessWidget {
   const SahayakApp({super.key});
   @override
   Widget build(BuildContext context) => MaterialApp(
-        title: 'Sahayak',
+        title: 'Upakar',
         debugShowCheckedModeBanner: false,
-        theme: ThemeData(useMaterial3: true, colorSchemeSeed: const Color(0xFF0B7A75)),
+        theme: ThemeData(useMaterial3: true, colorSchemeSeed: const Color(0xFF1565C0)),
         home: const Boot(),
       );
 }

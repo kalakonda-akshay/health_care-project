@@ -1,10 +1,9 @@
 <div align="center">
 
-# Sahayak (सहायक)
+# Upakar (उपकार)
 ### An offline AI companion for India's ASHA health workers
 
-**Team QuantumSparks** · Team ID **ZE26H41** · Vidya Jyothi Institute of Technology, Hyderabad
-ZENITH 2K26 · Healthcare track · Problem **HC-05 / H5 — Frontline Health-Worker Companion for Low-Connectivity Areas**
+**Created by Akshay** · Built for low-connectivity frontline healthcare
 
 `100% offline` · `Answers only from the protocol book` · `Danger signs escalated by hard-coded rules` · `Android + Python`
 

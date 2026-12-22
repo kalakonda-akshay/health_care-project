@@ -100,7 +100,7 @@ class AskScreenState extends State<AskScreen> {
                 textInputAction: TextInputAction.send,
                 onSubmitted: submit,
                 decoration: InputDecoration(
-                  hintText: app.voice.listening ? 'Listening…' : (app.voice.micError.isNotEmpty ? app.voice.micError : 'Ask Sahayak…'),
+                  hintText: app.voice.listening ? 'Listening…' : (app.voice.micError.isNotEmpty ? app.voice.micError : 'Ask Upakar…'),
                   border: OutlineInputBorder(borderRadius: BorderRadius.circular(24)),
                   suffixIcon: app.voice.sttReady
                       ? IconButton(

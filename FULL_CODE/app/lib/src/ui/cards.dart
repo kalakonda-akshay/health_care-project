@@ -237,7 +237,7 @@ class NormalCard extends StatelessWidget {
           ]),
           const SizedBox(height: 6),
           if (turn.shown == null)
-            const Row(children: [SizedBox(width: 14, height: 14, child: CircularProgressIndicator(strokeWidth: 2)), SizedBox(width: 8), Text('Sahayak is writing…')])
+            const Row(children: [SizedBox(width: 14, height: 14, child: CircularProgressIndicator(strokeWidth: 2)), SizedBox(width: 8), Text('Upakar is writing…')])
           else
             Text(turn.shown!, style: const TextStyle(fontSize: 16, height: 1.35)),
           Text(

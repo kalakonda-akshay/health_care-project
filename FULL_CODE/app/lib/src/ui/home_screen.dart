@@ -24,7 +24,7 @@ class _HomeScreenState extends State<HomeScreen> {
         final top = app.visits.topFirst();
         return ListView(padding: const EdgeInsets.all(16), children: [
           const Row(children: [
-            Text('सहायक Sahayak', style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
+            Text('उपकार Upakar', style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
             Spacer(),
             OfflineBadge(),
           ]),
@@ -40,7 +40,7 @@ class _HomeScreenState extends State<HomeScreen> {
               widget.onAsk(q);
             },
             decoration: InputDecoration(
-              hintText: 'Ask Sahayak a question…',
+              hintText: 'Ask Upakar a question…',
               border: OutlineInputBorder(borderRadius: BorderRadius.circular(28)),
               prefixIcon: const Icon(Icons.search),
               suffixIcon: IconButton(

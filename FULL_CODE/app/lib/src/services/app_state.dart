@@ -105,7 +105,7 @@ class AppState extends ChangeNotifier {
     final t = DateTime.now();
     String two(int n) => n.toString().padLeft(2, '0');
     return [
-      'REFERRAL SLIP (Sahayak, made offline)',
+      'REFERRAL SLIP (Upakar, made offline)',
       'Time: ${t.year}-${two(t.month)}-${two(t.day)} ${two(t.hour)}:${two(t.minute)}',
       'ASHA: ${visits.ashaName} (${visits.ashaId}), ${visits.villages}',
       'Patient / description (as typed): "$q"',
