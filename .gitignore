@@ -1,0 +1,29 @@
+# the organisers' pack data and downloaded models (put them next to FULL_CODE; see README)
+/data/
+/models/
+.env
+.venv/
+venv/
+node_modules/
+# python
+__pycache__/
+*.pyc
+# flutter / android build output and machine-specific files
+FULL_CODE/app/build/
+FULL_CODE/app/.dart_tool/
+FULL_CODE/app/.flutter-plugins*
+FULL_CODE/app/.packages
+FULL_CODE/app/android/.gradle/
+FULL_CODE/app/android/local.properties
+FULL_CODE/app/android/app/.cxx/
+FULL_CODE/app/release/
+*.iml
+.idea/
+# the bundled ~550 MB on-device model (fetched by FULL_CODE/app/prepare_assets.py, not committed)
+FULL_CODE/app/assets/model/*.task
+# scorer output
+score.json
+/evaluate.py
+# built APKs (too large for git; share via Releases/Drive)
+*.apk
+.vercel/

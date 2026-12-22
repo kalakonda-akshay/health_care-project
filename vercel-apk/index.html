@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahayak (सहायक) — Offline ASHA Companion APK</title>
+  <style>
+    :root {
+      --teal: #0b7a75;
+      --teal-dark: #085c58;
+      --bg: #f4f7f6;
+      --card: #ffffff;
+      --text: #1b2424;
+      --muted: #5a6868;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .card {
+      max-width: 480px;
+      width: 100%;
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+    .badge {
+      display: inline-block;
+      background: #e0f2f1;
+      color: var(--teal-dark);
+      font-weight: 600;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    .subtitle { margin: 0 0 20px; color: var(--muted); font-size: 15px; line-height: 1.45; }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--teal);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 15px 20px;
+      border-radius: 12px;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--teal-dark); }
+    .steps {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid #e5eceb;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .steps strong { color: var(--text); }
+    .steps ol { padding-left: 18px; margin: 8px 0 0; }
+    .foot {
+      margin-top: 18px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">100% Offline • Android (arm64)</span>
+    <h1>Sahayak (सहायक)</h1>
+    <p class="subtitle">
+      Offline AI companion for India's ASHA health workers — protocol answers, hard-coded danger escalation, daily visit list, and Patient / ASHA / Admin role dashboards.
+    </p>
+
+    <a class="btn" href="./app-release.apk" download="Sahayak-app-release.apk">
+      Download Android APK
+    </a>
+
+    <div class="steps">
+      <strong>How to install on your Android phone:</strong>
+      <ol>
+        <li>Tap <strong>Download Android APK</strong> above.</li>
+        <li>Open the downloaded <code>Sahayak-app-release.apk</code> file.</li>
+        <li>If prompted, allow <strong>Install from this source</strong> and tap <strong>Install</strong>.</li>
+      </ol>
+    </div>
+
+    <div class="foot">
+      Team QuantumSparks (ZE26H41) • ZENITH 2K26
+    </div>
+  </main>
+</body>
+</html>

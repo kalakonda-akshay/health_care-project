@@ -1,0 +1,9 @@
+# Python brain (laptop). The phone app needs none of this.
+pandas
+numpy
+huggingface_hub
+psutil
+# optional: embeddings (--emb)
+sentence-transformers
+# optional: local LLM (--llm). 0.2.90 is pinned: 0.3.x crashed with an illegal-instruction error on the dev laptop CPU.
+llama-cpp-python==0.2.90

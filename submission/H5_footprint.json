@@ -1,0 +1,10 @@
+{
+  "model_names": [
+    "none (hard-coded danger rules + BM25 keyword search + Hinglish word map)"
+  ],
+  "model_size_mb": 0.35,
+  "peak_ram_mb": 31,
+  "median_latency_ms_cpu": 1.19,
+  "offline": true,
+  "notes": "Rules and protocol text only (rules.json + sections.json). Measured on a laptop CPU in a fresh Python process, peak RSS over all 200 test questions. An optional Qwen2.5-0.5B rewrite and laptop embeddings exist but are OFF in this submission."
+}
