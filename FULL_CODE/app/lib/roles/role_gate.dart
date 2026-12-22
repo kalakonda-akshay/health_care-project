@@ -54,6 +54,10 @@ class RoleSelectorScreen extends StatelessWidget {
             ]),
           ),
         ),
+        bottomNavigationBar: const Padding(
+          padding: EdgeInsets.only(bottom: 16),
+          child: Text('Created by Akshay', textAlign: TextAlign.center, style: TextStyle(fontSize: 13, color: Colors.black54)),
+        ),
       );
 
   Widget _big(BuildContext context, IconData icon, String en, String hi, VoidCallback onTap) => SizedBox(

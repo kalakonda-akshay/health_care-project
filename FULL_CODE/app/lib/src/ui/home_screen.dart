@@ -97,6 +97,8 @@ class _HomeScreenState extends State<HomeScreen> {
               onTap: () => widget.onTab(3),
             ),
           ),
+          const SizedBox(height: 16),
+          const Text('Created by Akshay', textAlign: TextAlign.center, style: TextStyle(fontSize: 12, color: Colors.black54)),
         ]);
       },
     );
